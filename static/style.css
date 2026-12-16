@@ -1,0 +1,89 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background: #f4f5fb;
+    color: #292b45;
+    margin: 0;
+}
+
+header {
+    background: #292957;
+    color: white;
+    padding: 25px 7%;
+}
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stats div, .panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.stats h2 {
+    color: #5552a1;
+}
+
+label {
+    display: block;
+    margin: 13px 0 7px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #5552a1;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.expense {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.delete {
+    background: #dc4545;
+}
+
+.alert {
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.success {
+    background: #e2f7e9;
+}
+
+.error {
+    background: #ffe5e5;
+}
+
+@media(max-width: 650px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
